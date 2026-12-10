@@ -20,7 +20,7 @@
     "sync:template": "node scripts/sync-template.js"
   },
   "engines": {
-    "node": ">=20.0.0"
+    "node": ">=22.0.0"
   },
   "dependencies": {
     "bcryptjs": "^3.0.3",
