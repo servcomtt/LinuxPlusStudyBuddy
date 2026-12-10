@@ -1,0 +1,121 @@
+{
+  "note": "Traceability for the Linux+ course (built 2026-12-10).",
+  "exam": "XK0-006",
+  "sources": [
+    "CompTIA Linux+ XK0-006 exam objectives v4.0 (Library/_sources/XK0-006/objectives; converted Library/XK0-006/objectives.md). Titles and numbering match meta.js.",
+    "Lesson topics, scenarios, labs, flashcards, chapter quizzes and the 64 chapter practice questions: original text written for this course",
+    "Library/XK0-005/questions.csv: provided XK0-005 question set, converted to quiz_data_full.js by lxp-bank.py (kit in _port-kits/linuxplus)",
+    "Library/XK0-006_LinuxPlus-StudyGuide (CompTIA Linux+ XK0-006 study guide): reference only, used to check lesson coverage; no text copied",
+    "materials/Dion Training CompTIA+Linux++Study+Guide.pdf (XK0-005 study notes): reference only, used to check lesson coverage; no text copied"
+  ],
+  "chapters": {
+    "ch1": {
+      "objectives": [
+        "1.1"
+      ],
+      "topics": 5,
+      "practice": 5
+    },
+    "ch2": {
+      "objectives": [
+        "1.2",
+        "1.3"
+      ],
+      "topics": 6,
+      "practice": 6
+    },
+    "ch3": {
+      "objectives": [
+        "1.4"
+      ],
+      "topics": 5,
+      "practice": 5
+    },
+    "ch4": {
+      "objectives": [
+        "1.5",
+        "1.6",
+        "1.7"
+      ],
+      "topics": 5,
+      "practice": 5
+    },
+    "ch5": {
+      "objectives": [
+        "2.1",
+        "2.2",
+        "2.3"
+      ],
+      "topics": 6,
+      "practice": 6
+    },
+    "ch6": {
+      "objectives": [
+        "2.4",
+        "2.5",
+        "2.6"
+      ],
+      "topics": 6,
+      "practice": 5
+    },
+    "ch7": {
+      "objectives": [
+        "3.1",
+        "3.2"
+      ],
+      "topics": 6,
+      "practice": 5
+    },
+    "ch8": {
+      "objectives": [
+        "3.3",
+        "3.4",
+        "3.5",
+        "3.6"
+      ],
+      "topics": 7,
+      "practice": 6
+    },
+    "ch9": {
+      "objectives": [
+        "4.1",
+        "4.2"
+      ],
+      "topics": 6,
+      "practice": 5
+    },
+    "ch10": {
+      "objectives": [
+        "4.3",
+        "4.4",
+        "4.5"
+      ],
+      "topics": 5,
+      "practice": 5
+    },
+    "ch11": {
+      "objectives": [
+        "5.1",
+        "5.2"
+      ],
+      "topics": 5,
+      "practice": 5
+    },
+    "ch12": {
+      "objectives": [
+        "5.3",
+        "5.4",
+        "5.5"
+      ],
+      "topics": 5,
+      "practice": 6
+    }
+  },
+  "flaggedGaps": [
+    "The provided question set was written for XK0-005, not XK0-006. Its questions were mapped to XK0-006 domains by keyword; XK0-006-only topics (Python, AI, monitoring/SLOs, OpenTofu, Netplan) have no provided questions.",
+    "Dropped from the provided set: 7 (drag-and-drop item with no answer key); 24 (unparsed options or no key); 25 (no option extracts an archive (ambiguous key)); 41 (no option permanently resolves the exhibit (ambiguous key)); 57 (simulation with no answer key); 65 (ambiguous key (community split, exhibit does not settle it)); 70 (answer options are images that were not extracted); 71 (unparsed options or no key); 76 (exhibit (log message) missing from source); 84 (ambiguous key (community split)); 101 (two options are equally correct (nslookup, host)); 111 (exhibit (/etc/hosts output) missing from source); 113 (malformed options, no correct answer); 162 (unparsed options or no key); 166 (no option forcibly kills a process (kill -9 missing)); 168 (vendor product question (not Linux+)); 169 (vendor product question (not Linux+)); 170 (vendor product question (not Linux+)); 171 (vendor product question (not Linux+)); 180 (drag-and-drop item with no answer key); 181 (source lost the keystroke (options read bg, bg, jobs -1, bg &)); 188 (unparsed options or no key); 199 (exhibit missing from source); 200 (no valid command among the options); 206 (exhibit missing from source); 221 (exhibit missing from source); 226 (exhibit missing from source); 235 (exhibit missing from source); 251 (exhibit missing from source).",
+    "Answer keys changed after review (community vote disagreed and the key was wrong): 17->C, 26->C, 30->C, 40->D, 46->C, 60->A, 68->CE, 69->C, 88->BF, 109->C, 126->AF, 128->A, 133->D, 137->A, 138->C, 141->D, 142->B, 143->D, 148->A, 163->C, 167->A.",
+    "Provided-set explanations: 78 of 228 have the source explanation; none has per-option wrong-answer notes.",
+    "Text repairs in the provided set: Q62 cloud.epio -> cloud.cpio (PDF slip), Q219 rw- -> rw in one option."
+  ]
+}

@@ -1,0 +1,1550 @@
+[
+  {
+    "num": 1,
+    "q": "An administrator must add the kernel parameter \"audit=1\" so it applies on every boot of a RHEL server. Which action accomplishes this?",
+    "opts": [
+      [
+        "A",
+        "Append audit=1 to /proc/cmdline"
+      ],
+      [
+        "B",
+        "Press e at the GRUB menu and add audit=1 to the linux line"
+      ],
+      [
+        "C",
+        "Add audit=1 to GRUB_CMDLINE_LINUX in /etc/default/grub and run grub2-mkconfig"
+      ],
+      [
+        "D",
+        "Add audit=1 to /etc/sysctl.conf and run sysctl -p"
+      ]
+    ],
+    "ans": "C",
+    "topic": "System Management"
+  },
+  {
+    "num": 2,
+    "q": "After replacing the RAID controller, a server stops at a dracut emergency shell because the root volume cannot be found. Which step will most likely fix the problem?",
+    "opts": [
+      [
+        "A",
+        "Rebuild the initramfs so it includes the new controller driver"
+      ],
+      [
+        "B",
+        "Reinstall GRUB2 to the first disk"
+      ],
+      [
+        "C",
+        "Run fsck on the root filesystem"
+      ],
+      [
+        "D",
+        "Change the default systemd target"
+      ]
+    ],
+    "ans": "A",
+    "topic": "System Management"
+  },
+  {
+    "num": 3,
+    "q": "A company requires that servers only boot signed bootloaders and kernels. Which firmware feature meets this requirement?",
+    "opts": [
+      [
+        "A",
+        "PXE"
+      ],
+      [
+        "B",
+        "Legacy BIOS compatibility mode"
+      ],
+      [
+        "C",
+        "GRUB password protection"
+      ],
+      [
+        "D",
+        "UEFI Secure Boot"
+      ]
+    ],
+    "ans": "D",
+    "topic": "System Management"
+  },
+  {
+    "num": 4,
+    "q": "Which directory should an administrator check first for the kernel images and initramfs files installed on a system?",
+    "opts": [
+      [
+        "A",
+        "/lib/modules"
+      ],
+      [
+        "B",
+        "/boot"
+      ],
+      [
+        "C",
+        "/usr/src"
+      ],
+      [
+        "D",
+        "/var/lib"
+      ]
+    ],
+    "ans": "B",
+    "topic": "System Management"
+  },
+  {
+    "num": 5,
+    "q": "A developer must install a precompiled binary on a cloud instance. \"uname -m\" returns aarch64. Which build should be downloaded?",
+    "opts": [
+      [
+        "A",
+        "x86_64"
+      ],
+      [
+        "B",
+        "i686"
+      ],
+      [
+        "C",
+        "ARM64"
+      ],
+      [
+        "D",
+        "RISC-V"
+      ]
+    ],
+    "ans": "C",
+    "topic": "System Management"
+  },
+  {
+    "num": 6,
+    "q": "An administrator enlarged a cloud VM's disk from 40 GB to 80 GB. The root filesystem is XFS on /dev/vda2, the last partition. Which commands make the new space usable without a reboot? (Choose two.)",
+    "opts": [
+      [
+        "A",
+        "growpart /dev/vda 2"
+      ],
+      [
+        "B",
+        "resize2fs /dev/vda2"
+      ],
+      [
+        "C",
+        "xfs_growfs /"
+      ],
+      [
+        "D",
+        "fdisk -l /dev/vda"
+      ],
+      [
+        "E",
+        "mkfs.xfs /dev/vda2"
+      ]
+    ],
+    "ans": "AC",
+    "topic": "System Management"
+  },
+  {
+    "num": 7,
+    "q": "A disk in an LVM volume group is reporting errors. The VG has enough free space on other disks. Which command moves the data off the failing disk while the volume stays online?",
+    "opts": [
+      [
+        "A",
+        "vgreduce datavg /dev/sdc"
+      ],
+      [
+        "B",
+        "lvremove /dev/datavg/applv"
+      ],
+      [
+        "C",
+        "pvmove /dev/sdc"
+      ],
+      [
+        "D",
+        "pvremove /dev/sdc"
+      ]
+    ],
+    "ans": "C",
+    "topic": "System Management"
+  },
+  {
+    "num": 8,
+    "q": "Users cannot create files in /var/spool/app, although \"df -h\" shows 35% free space. Which command best confirms the cause?",
+    "opts": [
+      [
+        "A",
+        "df -i /var"
+      ],
+      [
+        "B",
+        "du -sh /var/spool/app"
+      ],
+      [
+        "C",
+        "lsblk -f"
+      ],
+      [
+        "D",
+        "mount | grep var"
+      ]
+    ],
+    "ans": "A",
+    "topic": "System Management"
+  },
+  {
+    "num": 9,
+    "q": "Security policy requires that programs and device files on the /tmp filesystem are never honoured. Which mount options should be set? (Choose two.)",
+    "opts": [
+      [
+        "A",
+        "noexec"
+      ],
+      [
+        "B",
+        "noatime"
+      ],
+      [
+        "C",
+        "nodev"
+      ],
+      [
+        "D",
+        "nofail"
+      ],
+      [
+        "E",
+        "ro"
+      ]
+    ],
+    "ans": "AC",
+    "topic": "System Management"
+  },
+  {
+    "num": 10,
+    "q": "A technician needs to see which kernel driver is bound to each PCI network card. Which command shows this?",
+    "opts": [
+      [
+        "A",
+        "lsmod"
+      ],
+      [
+        "B",
+        "lsusb -v"
+      ],
+      [
+        "C",
+        "modinfo -p"
+      ],
+      [
+        "D",
+        "lspci -k"
+      ]
+    ],
+    "ans": "D",
+    "topic": "System Management"
+  },
+  {
+    "num": 11,
+    "q": "Which command shows the rebuild progress of a Linux software RAID 1 array after a disk replacement?",
+    "opts": [
+      [
+        "A",
+        "lvs -a"
+      ],
+      [
+        "B",
+        "cat /proc/mdstat"
+      ],
+      [
+        "C",
+        "smartctl -a /dev/md0"
+      ],
+      [
+        "D",
+        "blkid /dev/md0"
+      ]
+    ],
+    "ans": "B",
+    "topic": "System Management"
+  },
+  {
+    "num": 12,
+    "q": "A server resolves app.example.com to an old address, although \"dig app.example.com\" returns the new one. /etc/nsswitch.conf contains \"hosts: files dns\". What should the administrator check first?",
+    "opts": [
+      [
+        "A",
+        "The search line in /etc/resolv.conf"
+      ],
+      [
+        "B",
+        "The TTL on the DNS record"
+      ],
+      [
+        "C",
+        "An entry for app.example.com in /etc/hosts"
+      ],
+      [
+        "D",
+        "The default route"
+      ]
+    ],
+    "ans": "C",
+    "topic": "System Management"
+  },
+  {
+    "num": 13,
+    "q": "An administrator must permanently set a static IPv4 address on a RHEL server that uses NetworkManager. Which command should be used?",
+    "opts": [
+      [
+        "A",
+        "nmcli con mod ens192 ipv4.addresses 10.0.0.20/24 ipv4.method manual"
+      ],
+      [
+        "B",
+        "ip address add 10.0.0.20/24 dev ens192"
+      ],
+      [
+        "C",
+        "ifconfig ens192 10.0.0.20 netmask 255.255.255.0"
+      ],
+      [
+        "D",
+        "echo 10.0.0.20 > /etc/hostname"
+      ]
+    ],
+    "ans": "A",
+    "topic": "System Management"
+  },
+  {
+    "num": 14,
+    "q": "Developers say an API on port 8443 is down. The administrator confirms the service is running. Which command shows whether it listens on all addresses or only on localhost?",
+    "opts": [
+      [
+        "A",
+        "ping -c 3 localhost"
+      ],
+      [
+        "B",
+        "dig localhost"
+      ],
+      [
+        "C",
+        "traceroute 127.0.0.1"
+      ],
+      [
+        "D",
+        "ss -tlnp | grep 8443"
+      ]
+    ],
+    "ans": "D",
+    "topic": "System Management"
+  },
+  {
+    "num": 15,
+    "q": "A file transfer between two servers in the same rack runs at about 10 MB/s. Which command would quickly show whether a NIC negotiated 100 Mb/s instead of 1 Gb/s?",
+    "opts": [
+      [
+        "A",
+        "ip route"
+      ],
+      [
+        "B",
+        "ethtool eth0"
+      ],
+      [
+        "C",
+        "nslookup"
+      ],
+      [
+        "D",
+        "arp -a"
+      ]
+    ],
+    "ans": "B",
+    "topic": "System Management"
+  },
+  {
+    "num": 16,
+    "q": "An administrator wants to verify, from an app server, that TCP port 5432 on db01 accepts connections, without installing a database client. Which command is most suitable?",
+    "opts": [
+      [
+        "A",
+        "ping -p 5432 db01"
+      ],
+      [
+        "B",
+        "dig db01 5432"
+      ],
+      [
+        "C",
+        "nc -zv db01 5432"
+      ],
+      [
+        "D",
+        "ip route get db01"
+      ]
+    ],
+    "ans": "C",
+    "topic": "System Management"
+  },
+  {
+    "num": 17,
+    "q": "An administrator wants a script's normal output appended to /var/log/report.log and its error messages discarded. Which command line does this?",
+    "opts": [
+      [
+        "A",
+        "./report.sh > /var/log/report.log 2>&1"
+      ],
+      [
+        "B",
+        "./report.sh 2>> /var/log/report.log"
+      ],
+      [
+        "C",
+        "./report.sh >> /var/log/report.log 2>/dev/null"
+      ],
+      [
+        "D",
+        "./report.sh | tee /var/log/report.log"
+      ]
+    ],
+    "ans": "C",
+    "topic": "System Management"
+  },
+  {
+    "num": 18,
+    "q": "Which pipeline lists the login shells in /etc/passwd with a count of how many accounts use each?",
+    "opts": [
+      [
+        "A",
+        "cut -d: -f7 /etc/passwd | sort | uniq -c"
+      ],
+      [
+        "B",
+        "grep shell /etc/passwd | wc -l"
+      ],
+      [
+        "C",
+        "awk -F: '{print $1}' /etc/passwd | uniq"
+      ],
+      [
+        "D",
+        "sort /etc/passwd | tr : \" \""
+      ]
+    ],
+    "ans": "A",
+    "topic": "System Management"
+  },
+  {
+    "num": 19,
+    "q": "An administrator needs to copy /srv/www to a standby server every night, sending only changed files and removing files that were deleted at the source. Which command should be used?",
+    "opts": [
+      [
+        "A",
+        "scp -r /srv/www standby:/srv/"
+      ],
+      [
+        "B",
+        "tar -czf - /srv/www | ssh standby tar -xzf -"
+      ],
+      [
+        "C",
+        "dd if=/srv/www of=standby:/srv/www"
+      ],
+      [
+        "D",
+        "rsync -az --delete /srv/www/ standby:/srv/www/"
+      ]
+    ],
+    "ans": "D",
+    "topic": "System Management"
+  },
+  {
+    "num": 20,
+    "q": "A legacy VM disk was exported from another hypervisor as web01.vmdk. Which command prepares it for use with KVM?",
+    "opts": [
+      [
+        "A",
+        "virsh migrate web01.vmdk"
+      ],
+      [
+        "B",
+        "qemu-img convert -O qcow2 web01.vmdk web01.qcow2"
+      ],
+      [
+        "C",
+        "dd if=web01.vmdk of=/dev/vda"
+      ],
+      [
+        "D",
+        "virt-clone --original web01.vmdk"
+      ]
+    ],
+    "ans": "B",
+    "topic": "System Management"
+  },
+  {
+    "num": 21,
+    "q": "Engineers want to run a hypervisor inside a KVM guest to build a training lab. Which feature must be enabled on the host?",
+    "opts": [
+      [
+        "A",
+        "VirtIO drivers"
+      ],
+      [
+        "B",
+        "Host-only networking"
+      ],
+      [
+        "C",
+        "Nested virtualization"
+      ],
+      [
+        "D",
+        "Live migration"
+      ]
+    ],
+    "ans": "C",
+    "topic": "System Management"
+  },
+  {
+    "num": 22,
+    "q": "A security audit requires a list of all SUID files on the root filesystem. Which command provides it?",
+    "opts": [
+      [
+        "A",
+        "locate -perm 4000"
+      ],
+      [
+        "B",
+        "ls -lR / | grep rws"
+      ],
+      [
+        "C",
+        "find / -xdev -perm -4000 -type f"
+      ],
+      [
+        "D",
+        "stat -c %a / | grep 4"
+      ]
+    ],
+    "ans": "C",
+    "topic": "Services and User Management"
+  },
+  {
+    "num": 23,
+    "q": "A departing employee's account must be disabled immediately, including logins with SSH keys, while their files are kept for review. Which action is most effective?",
+    "opts": [
+      [
+        "A",
+        "usermod -e 1 -s /sbin/nologin jsmith"
+      ],
+      [
+        "B",
+        "passwd -l jsmith"
+      ],
+      [
+        "C",
+        "userdel jsmith"
+      ],
+      [
+        "D",
+        "chage -M 0 jsmith"
+      ]
+    ],
+    "ans": "A",
+    "topic": "Services and User Management"
+  },
+  {
+    "num": 24,
+    "q": "A batch job is slowing down an interactive application. The administrator wants the batch job (PID 4521) to keep running but receive less CPU time. Which command should be used?",
+    "opts": [
+      [
+        "A",
+        "kill -STOP 4521"
+      ],
+      [
+        "B",
+        "nice -n -10 4521"
+      ],
+      [
+        "C",
+        "kill -9 4521"
+      ],
+      [
+        "D",
+        "renice -n 15 -p 4521"
+      ]
+    ],
+    "ans": "D",
+    "topic": "Services and User Management"
+  },
+  {
+    "num": 25,
+    "q": "The df command shows /var at 100%, but \"du -sh /var\" reports far less used space. Which command will most likely reveal the cause?",
+    "opts": [
+      [
+        "A",
+        "df -i"
+      ],
+      [
+        "B",
+        "lsof +L1"
+      ],
+      [
+        "C",
+        "fsck /var"
+      ],
+      [
+        "D",
+        "ls -la /var"
+      ]
+    ],
+    "ans": "B",
+    "topic": "Services and User Management"
+  },
+  {
+    "num": 26,
+    "q": "A web server daemon re-reads its configuration when it receives a hang-up signal. Which command reloads it without stopping service?",
+    "opts": [
+      [
+        "A",
+        "kill -9 $(pidof httpd)"
+      ],
+      [
+        "B",
+        "killall -STOP httpd"
+      ],
+      [
+        "C",
+        "kill -HUP $(pidof -s httpd)"
+      ],
+      [
+        "D",
+        "kill -15 $(pidof httpd)"
+      ]
+    ],
+    "ans": "C",
+    "topic": "Services and User Management"
+  },
+  {
+    "num": 27,
+    "q": "A maintenance script must run at 02:15 every weekday. Which crontab entry is correct?",
+    "opts": [
+      [
+        "A",
+        "15 2 * * 1-5 /opt/maint.sh"
+      ],
+      [
+        "B",
+        "2 15 * * 1-5 /opt/maint.sh"
+      ],
+      [
+        "C",
+        "15 2 1-5 * * /opt/maint.sh"
+      ],
+      [
+        "D",
+        "* 2 15 * 1-5 /opt/maint.sh"
+      ]
+    ],
+    "ans": "A",
+    "topic": "Services and User Management"
+  },
+  {
+    "num": 28,
+    "q": "A RHEL server must never install kernel updates automatically during routine \"dnf upgrade\" runs. Which change meets this requirement?",
+    "opts": [
+      [
+        "A",
+        "Run dnf remove kernel"
+      ],
+      [
+        "B",
+        "Set gpgcheck=0 for the BaseOS repository"
+      ],
+      [
+        "C",
+        "Add exclude=kernel* to /etc/dnf/dnf.conf"
+      ],
+      [
+        "D",
+        "Run apt-mark hold linux-image"
+      ]
+    ],
+    "ans": "C",
+    "topic": "Services and User Management"
+  },
+  {
+    "num": 29,
+    "q": "An administrator created backup.service and backup.timer with OnCalendar=daily. After a reboot the job has not run. What is the most likely missing step?",
+    "opts": [
+      [
+        "A",
+        "systemctl enable --now backup.timer"
+      ],
+      [
+        "B",
+        "systemctl enable --now backup.service"
+      ],
+      [
+        "C",
+        "systemctl mask backup.service"
+      ],
+      [
+        "D",
+        "crontab -e"
+      ]
+    ],
+    "ans": "A",
+    "topic": "Services and User Management"
+  },
+  {
+    "num": 30,
+    "q": "A container image must always run /usr/local/bin/app, while operators may pass different command-line options at run time. Which Dockerfile lines achieve this?",
+    "opts": [
+      [
+        "A",
+        "CMD [\"/usr/local/bin/app\"] and ENTRYPOINT [\"--serve\"]"
+      ],
+      [
+        "B",
+        "RUN /usr/local/bin/app --serve"
+      ],
+      [
+        "C",
+        "FROM /usr/local/bin/app"
+      ],
+      [
+        "D",
+        "ENTRYPOINT [\"/usr/local/bin/app\"] and CMD [\"--serve\"]"
+      ]
+    ],
+    "ans": "D",
+    "topic": "Services and User Management"
+  },
+  {
+    "num": 31,
+    "q": "On an SELinux-enforcing host, a Podman container cannot read files in a bind-mounted host directory, although the Unix permissions are correct. Which change resolves this?",
+    "opts": [
+      [
+        "A",
+        "Run the container with --privileged"
+      ],
+      [
+        "B",
+        "Add :Z to the volume option, such as -v /srv/app:/data:Z"
+      ],
+      [
+        "C",
+        "Run setenforce 0"
+      ],
+      [
+        "D",
+        "chmod 777 /srv/app"
+      ]
+    ],
+    "ans": "B",
+    "topic": "Services and User Management"
+  },
+  {
+    "num": 32,
+    "q": "A service fails to start after a configuration change. Which command shows its recent log messages?",
+    "opts": [
+      [
+        "A",
+        "systemctl list-timers"
+      ],
+      [
+        "B",
+        "dmesg -c"
+      ],
+      [
+        "C",
+        "journalctl -u app.service -e"
+      ],
+      [
+        "D",
+        "systemd-analyze blame"
+      ]
+    ],
+    "ans": "C",
+    "topic": "Services and User Management"
+  },
+  {
+    "num": 33,
+    "q": "An organization must require a one-time code in addition to a password for every SSH login on its Linux servers. Where should this be configured?",
+    "opts": [
+      [
+        "A",
+        "SELinux booleans"
+      ],
+      [
+        "B",
+        "/etc/nsswitch.conf"
+      ],
+      [
+        "C",
+        "The PAM stack for sshd"
+      ],
+      [
+        "D",
+        "The Kerberos KDC"
+      ]
+    ],
+    "ans": "C",
+    "topic": "Security"
+  },
+  {
+    "num": 34,
+    "q": "An administrator ran \"firewall-cmd --add-port=5000/tcp\" and the application works. Which command makes the change survive a reboot?",
+    "opts": [
+      [
+        "A",
+        "firewall-cmd --runtime-to-permanent"
+      ],
+      [
+        "B",
+        "firewall-cmd --reload"
+      ],
+      [
+        "C",
+        "systemctl restart firewalld"
+      ],
+      [
+        "D",
+        "iptables-save"
+      ]
+    ],
+    "ans": "A",
+    "topic": "Security"
+  },
+  {
+    "num": 35,
+    "q": "A security team needs a record of every write to /etc/passwd, including the user who made it. Which configuration provides this?",
+    "opts": [
+      [
+        "A",
+        "chattr +i /etc/passwd"
+      ],
+      [
+        "B",
+        "A logrotate rule for /etc/passwd"
+      ],
+      [
+        "C",
+        "An rsyslog rule for auth.* events"
+      ],
+      [
+        "D",
+        "-w /etc/passwd -p wa -k passwd in an audit rules file"
+      ]
+    ],
+    "ans": "D",
+    "topic": "Security"
+  },
+  {
+    "num": 36,
+    "q": "A Linux gateway must let hosts on 192.168.10.0/24 reach the internet through its public interface. Which two settings are required? (Choose two.)",
+    "opts": [
+      [
+        "A",
+        "net.ipv4.ip_forward = 1"
+      ],
+      [
+        "B",
+        "Masquerading (source NAT) on the public interface"
+      ],
+      [
+        "C",
+        "A DNAT rule for port 80"
+      ],
+      [
+        "D",
+        "Storage=persistent in journald.conf"
+      ],
+      [
+        "E",
+        "A static route to 192.168.10.0/24 on every internet host"
+      ]
+    ],
+    "ans": "AB",
+    "topic": "Security"
+  },
+  {
+    "num": 37,
+    "q": "Domain users suddenly cannot log in to a Linux server joined to AD with SSSD, and the logs mention clock skew. What should the administrator fix first?",
+    "opts": [
+      [
+        "A",
+        "The SELinux mode"
+      ],
+      [
+        "B",
+        "Time synchronisation on the server"
+      ],
+      [
+        "C",
+        "The PAM password module order"
+      ],
+      [
+        "D",
+        "The firewall zone"
+      ]
+    ],
+    "ans": "B",
+    "topic": "Security"
+  },
+  {
+    "num": 38,
+    "q": "The web team needs to restart Nginx on web01 without receiving full root access. Which sudoers entry follows least privilege?",
+    "opts": [
+      [
+        "A",
+        "%webteam ALL=(ALL) ALL"
+      ],
+      [
+        "B",
+        "%webteam ALL=(root) NOPASSWD: ALL"
+      ],
+      [
+        "C",
+        "%webteam ALL=(root) /usr/bin/systemctl restart nginx"
+      ],
+      [
+        "D",
+        "webteam ALL=(ALL) /bin/bash"
+      ]
+    ],
+    "ans": "C",
+    "topic": "Security"
+  },
+  {
+    "num": 39,
+    "q": "Apache on an SELinux-enforcing server must connect to a back-end application over the network, but connections are denied with AVC messages. Which command resolves this correctly?",
+    "opts": [
+      [
+        "A",
+        "setsebool -P httpd_can_network_connect on"
+      ],
+      [
+        "B",
+        "setenforce 0"
+      ],
+      [
+        "C",
+        "chmod 777 /var/www"
+      ],
+      [
+        "D",
+        "chcon -t unconfined_t /usr/sbin/httpd"
+      ]
+    ],
+    "ans": "A",
+    "topic": "Security"
+  },
+  {
+    "num": 40,
+    "q": "Members of the finance group share /srv/finance. Each file must belong to the finance group, and users must not be able to delete files created by others. Which command sets this up?",
+    "opts": [
+      [
+        "A",
+        "chmod 1770 /srv/finance"
+      ],
+      [
+        "B",
+        "chmod 2770 /srv/finance"
+      ],
+      [
+        "C",
+        "chmod 4770 /srv/finance"
+      ],
+      [
+        "D",
+        "chmod 3770 /srv/finance"
+      ]
+    ],
+    "ans": "D",
+    "topic": "Security"
+  },
+  {
+    "num": 41,
+    "q": "An auditor reports that a server still accepts TLS 1.0. Which approach best removes weak protocols system-wide on RHEL?",
+    "opts": [
+      [
+        "A",
+        "Disable SELinux"
+      ],
+      [
+        "B",
+        "update-crypto-policies --set DEFAULT or FUTURE"
+      ],
+      [
+        "C",
+        "Generate a new self-signed certificate"
+      ],
+      [
+        "D",
+        "Restart sshd"
+      ]
+    ],
+    "ans": "B",
+    "topic": "Security"
+  },
+  {
+    "num": 42,
+    "q": "A vulnerability scanner flags a RHEL server because its OpenSSL version number matches one listed in a CVE. What should the administrator do first?",
+    "opts": [
+      [
+        "A",
+        "Compile the newest OpenSSL from source"
+      ],
+      [
+        "B",
+        "Remove OpenSSL"
+      ],
+      [
+        "C",
+        "Check the package changelog or vendor advisory for a backported fix"
+      ],
+      [
+        "D",
+        "Disable the scanner check permanently"
+      ]
+    ],
+    "ans": "C",
+    "topic": "Security"
+  },
+  {
+    "num": 43,
+    "q": "Decommissioned drives that held LUKS-encrypted data must be made unrecoverable quickly before resale. Which method is most efficient?",
+    "opts": [
+      [
+        "A",
+        "Cryptographic erasure: destroy the LUKS header and key slots"
+      ],
+      [
+        "B",
+        "Delete the partition table with fdisk"
+      ],
+      [
+        "C",
+        "Run rm -rf on the mounted filesystem"
+      ],
+      [
+        "D",
+        "Run fsck -y on the device"
+      ]
+    ],
+    "ans": "A",
+    "topic": "Security"
+  },
+  {
+    "num": 44,
+    "q": "An administrator must ensure that the chrony package is installed and running on 300 servers, with no software installed on the servers beyond SSH and Python. Which approach meets this requirement?",
+    "opts": [
+      [
+        "A",
+        "A Puppet agent on each server"
+      ],
+      [
+        "B",
+        "A Kickstart file"
+      ],
+      [
+        "C",
+        "An Ansible playbook using the package and service modules"
+      ],
+      [
+        "D",
+        "A Docker Swarm service"
+      ]
+    ],
+    "ans": "C",
+    "topic": "Automation, Orchestration, and Scripting"
+  },
+  {
+    "num": 45,
+    "q": "A new cloud instance must create an admin user with an SSH key and install nginx during its first boot. Which technology should supply this configuration?",
+    "opts": [
+      [
+        "A",
+        "cloud-init user data"
+      ],
+      [
+        "B",
+        "An /etc/fstab entry"
+      ],
+      [
+        "C",
+        "A systemd timer"
+      ],
+      [
+        "D",
+        "An Ansible inventory"
+      ]
+    ],
+    "ans": "A",
+    "topic": "Automation, Orchestration, and Scripting"
+  },
+  {
+    "num": 46,
+    "q": "A script line reads: count=$(grep -c ERROR /var/log/app.log). Which statement correctly tests whether more than 10 errors were found?",
+    "opts": [
+      [
+        "A",
+        "if [ \"$count\" > 10 ]; then"
+      ],
+      [
+        "B",
+        "if [ count -gt 10 ]; then"
+      ],
+      [
+        "C",
+        "if [ \"$count\" == \"10+\" ]; then"
+      ],
+      [
+        "D",
+        "if [ \"$count\" -gt 10 ]; then"
+      ]
+    ],
+    "ans": "D",
+    "topic": "Automation, Orchestration, and Scripting"
+  },
+  {
+    "num": 47,
+    "q": "A team wants every change to its Kubernetes manifests to be reviewed in Git and then applied automatically so the cluster always matches the repository. Which practice is this?",
+    "opts": [
+      [
+        "A",
+        "Shift-left testing"
+      ],
+      [
+        "B",
+        "GitOps"
+      ],
+      [
+        "C",
+        "Configuration drift"
+      ],
+      [
+        "D",
+        "Blue-green deployment"
+      ]
+    ],
+    "ans": "B",
+    "topic": "Automation, Orchestration, and Scripting"
+  },
+  {
+    "num": 48,
+    "q": "A backup script must process each line of /etc/backup.list, which contains one directory path per line, including paths with spaces. Which loop is correct?",
+    "opts": [
+      [
+        "A",
+        "for d in $(cat /etc/backup.list); do tar -czf \"/b/$(basename \"$d\").tgz\" \"$d\"; done"
+      ],
+      [
+        "B",
+        "until read d; do tar -czf /b/$d.tgz $d; done"
+      ],
+      [
+        "C",
+        "while read -r d; do tar -czf \"/b/$(basename \"$d\").tgz\" \"$d\"; done < /etc/backup.list"
+      ],
+      [
+        "D",
+        "case $(cat /etc/backup.list) in *) tar -czf /b/x.tgz;; esac"
+      ]
+    ],
+    "ans": "C",
+    "topic": "Automation, Orchestration, and Scripting"
+  },
+  {
+    "num": 49,
+    "q": "A Python monitoring script needs the requests library, but the server's OS tools must not be affected. What should the administrator do?",
+    "opts": [
+      [
+        "A",
+        "sudo pip install requests"
+      ],
+      [
+        "B",
+        "Copy requests from another server into /usr/lib/python3"
+      ],
+      [
+        "C",
+        "Create a virtual environment with python3 -m venv and install requests into it"
+      ],
+      [
+        "D",
+        "Downgrade to Python 2"
+      ]
+    ],
+    "ans": "C",
+    "topic": "Automation, Orchestration, and Scripting"
+  },
+  {
+    "num": 50,
+    "q": "An administrator created a feature branch, committed changes and now needs them on the remote repository so a colleague can review them. Which command should be run?",
+    "opts": [
+      [
+        "A",
+        "git push origin feature-branch"
+      ],
+      [
+        "B",
+        "git commit -a"
+      ],
+      [
+        "C",
+        "git fetch origin"
+      ],
+      [
+        "D",
+        "git stash"
+      ]
+    ],
+    "ans": "A",
+    "topic": "Automation, Orchestration, and Scripting"
+  },
+  {
+    "num": 51,
+    "q": "Generated build files and a .env file with credentials keep appearing in \"git status\". How should the administrator stop Git from tracking them?",
+    "opts": [
+      [
+        "A",
+        "Run git reset --hard"
+      ],
+      [
+        "B",
+        "Delete the .git directory"
+      ],
+      [
+        "C",
+        "Run git tag ignore"
+      ],
+      [
+        "D",
+        "Add their patterns to .gitignore"
+      ]
+    ],
+    "ans": "D",
+    "topic": "Automation, Orchestration, and Scripting"
+  },
+  {
+    "num": 52,
+    "q": "An engineer used an AI assistant to write an Ansible playbook that changes firewall rules. What is the best next step?",
+    "opts": [
+      [
+        "A",
+        "Run it against all production servers to save time"
+      ],
+      [
+        "B",
+        "Review it, test it in a lab or staging environment and have it peer reviewed"
+      ],
+      [
+        "C",
+        "Ask the AI whether it is correct and then deploy"
+      ],
+      [
+        "D",
+        "Commit it straight to main to trigger deployment"
+      ]
+    ],
+    "ans": "B",
+    "topic": "Automation, Orchestration, and Scripting"
+  },
+  {
+    "num": 53,
+    "q": "Which practice best protects confidential data when using AI tools at work?",
+    "opts": [
+      [
+        "A",
+        "Use any public chatbot as long as you delete the chat afterwards"
+      ],
+      [
+        "B",
+        "Paste data only in small pieces"
+      ],
+      [
+        "C",
+        "Use only approved tools and remove secrets and customer data from prompts"
+      ],
+      [
+        "D",
+        "Encode data in Base64 before pasting"
+      ]
+    ],
+    "ans": "C",
+    "topic": "Automation, Orchestration, and Scripting"
+  },
+  {
+    "num": 54,
+    "q": "A monitoring tool must receive an immediate message whenever a network switch reports a failed power supply, without waiting for the next poll. Which mechanism provides this?",
+    "opts": [
+      [
+        "A",
+        "SNMP GET polling every 15 minutes"
+      ],
+      [
+        "B",
+        "A cron job running ping"
+      ],
+      [
+        "C",
+        "SNMP traps"
+      ],
+      [
+        "D",
+        "Log rotation"
+      ]
+    ],
+    "ans": "C",
+    "topic": "Troubleshooting"
+  },
+  {
+    "num": 55,
+    "q": "A cloned VM boots into emergency mode with \"Timed out waiting for device /dev/disk/by-uuid/...\". The data disk is present. What is the most likely cause?",
+    "opts": [
+      [
+        "A",
+        "The fstab entry refers to the original disk's UUID"
+      ],
+      [
+        "B",
+        "SELinux is enforcing"
+      ],
+      [
+        "C",
+        "The root password expired"
+      ],
+      [
+        "D",
+        "The network is down"
+      ]
+    ],
+    "ans": "A",
+    "topic": "Troubleshooting"
+  },
+  {
+    "num": 56,
+    "q": "Users receive \"No space left on device\" on /home, but \"df -h /home\" shows 60% used. Which command should the administrator run next?",
+    "opts": [
+      [
+        "A",
+        "fsck /home"
+      ],
+      [
+        "B",
+        "mkfs.ext4 /dev/sdb1"
+      ],
+      [
+        "C",
+        "chattr -i /home"
+      ],
+      [
+        "D",
+        "df -i /home"
+      ]
+    ],
+    "ans": "D",
+    "topic": "Troubleshooting"
+  },
+  {
+    "num": 57,
+    "q": "An application server's Java process is killed every few days. The journal shows \"Out of memory: Killed process 4211 (java)\", and its resident memory grows steadily after each restart. What is the most likely cause?",
+    "opts": [
+      [
+        "A",
+        "A full root filesystem"
+      ],
+      [
+        "B",
+        "A memory leak in the application"
+      ],
+      [
+        "C",
+        "A wrong default gateway"
+      ],
+      [
+        "D",
+        "An expired TLS certificate"
+      ]
+    ],
+    "ans": "B",
+    "topic": "Troubleshooting"
+  },
+  {
+    "num": 58,
+    "q": "After a kernel update, a server reboots into a kernel panic. What should the administrator do first to restore service?",
+    "opts": [
+      [
+        "A",
+        "Reinstall the operating system"
+      ],
+      [
+        "B",
+        "Run fsck -y on every filesystem"
+      ],
+      [
+        "C",
+        "Select the previous kernel from the GRUB menu"
+      ],
+      [
+        "D",
+        "Disable SELinux on the kernel command line"
+      ]
+    ],
+    "ans": "C",
+    "topic": "Troubleshooting"
+  },
+  {
+    "num": 59,
+    "q": "A server has intermittent internet connectivity. \"ip route\" shows \"default via 203.0.113.1 dev ens3\" and \"default via 10.0.5.1 dev ens11\". What is the most likely cause?",
+    "opts": [
+      [
+        "A",
+        "The DNS server is internal only"
+      ],
+      [
+        "B",
+        "The ARP cache is stale"
+      ],
+      [
+        "C",
+        "Two default routes are configured"
+      ],
+      [
+        "D",
+        "IPv6 is disabled"
+      ]
+    ],
+    "ans": "C",
+    "topic": "Troubleshooting"
+  },
+  {
+    "num": 60,
+    "q": "Apache returns 403 Forbidden for files in /srv/site, although they are 644 and owned by apache. \"ls -Z\" shows the type user_home_t. Which action fixes this correctly?",
+    "opts": [
+      [
+        "A",
+        "semanage fcontext -a -t httpd_sys_content_t \"/srv/site(/.*)?\" && restorecon -Rv /srv/site"
+      ],
+      [
+        "B",
+        "setenforce 0"
+      ],
+      [
+        "C",
+        "chmod 777 /srv/site"
+      ],
+      [
+        "D",
+        "chown root:root /srv/site"
+      ]
+    ],
+    "ans": "A",
+    "topic": "Troubleshooting"
+  },
+  {
+    "num": 61,
+    "q": "Users report a slow database. top shows \"%wa 38.0\", the CPUs are otherwise idle, and memory is plentiful. Which command should the administrator run next?",
+    "opts": [
+      [
+        "A",
+        "renice -n -20 $(pidof mysqld)"
+      ],
+      [
+        "B",
+        "free -h"
+      ],
+      [
+        "C",
+        "ss -tulpn"
+      ],
+      [
+        "D",
+        "iostat -xz 1"
+      ]
+    ],
+    "ans": "D",
+    "topic": "Troubleshooting"
+  },
+  {
+    "num": 62,
+    "q": "A legacy client can no longer connect to an internal web service after the server was hardened. The error mentions \"no shared cipher\". What is the cause?",
+    "opts": [
+      [
+        "A",
+        "The certificate has expired"
+      ],
+      [
+        "B",
+        "The client supports only protocols or ciphers that the server now rejects"
+      ],
+      [
+        "C",
+        "The firewall blocks port 443"
+      ],
+      [
+        "D",
+        "DNS returns the wrong address"
+      ]
+    ],
+    "ans": "B",
+    "topic": "Troubleshooting"
+  },
+  {
+    "num": 63,
+    "q": "A VM's applications are slow. vmstat shows high values in the si and so columns every second, and free -h shows almost no available memory. Which problem is this?",
+    "opts": [
+      [
+        "A",
+        "A CPU bottleneck"
+      ],
+      [
+        "B",
+        "Network packet loss"
+      ],
+      [
+        "C",
+        "Excessive swapping because memory is exhausted"
+      ],
+      [
+        "D",
+        "High steal time"
+      ]
+    ],
+    "ans": "C",
+    "topic": "Troubleshooting"
+  },
+  {
+    "num": 64,
+    "q": "A user can log in at the console but SSH key login fails with \"Permission denied (publickey)\". The key is correct. Which is the most likely cause?",
+    "opts": [
+      [
+        "A",
+        "The user's ~/.ssh/authorized_keys is writable by other users"
+      ],
+      [
+        "B",
+        "The server's firewall blocks port 22"
+      ],
+      [
+        "C",
+        "The user's password has expired"
+      ],
+      [
+        "D",
+        "SELinux is in permissive mode"
+      ]
+    ],
+    "ans": "A",
+    "topic": "Troubleshooting"
+  }
+]
