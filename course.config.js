@@ -4,7 +4,7 @@
 // this file and content/src/ are never overwritten by a sync. After editing, run: node scripts/build-content.js
 module.exports = {
   // Template version this course's engine files were last synced from (written by scripts/sync-template.js).
-  templateVersion: 'template-v8',
+  templateVersion: 'template-v9',
 
   // Identity
   slug: 'linuxplus',
