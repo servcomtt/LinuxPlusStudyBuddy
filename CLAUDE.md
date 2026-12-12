@@ -43,7 +43,7 @@ Rules for this folder:
   | 11 Monitoring and System Troubleshooting | 5.1, 5.2 |
   | 12 Network, Security and Performance Troubleshooting | 5.3, 5.4, 5.5 |
 
-- **Provided practice set:** `quiz_data_full.js`, 228 of the 257 questions in `Library/XK0-005/questions.csv`
+- **Provided practice set:** `quiz_data_full.js`, 227 of the 257 questions (228 before the second review) in `Library/XK0-005/questions.csv`
   (an **XK0-005** set), mapped by keyword to the XK0-006 domains, with 63 exhibit images in `quiz_images/`.
   Converter and report: `H:\COURSES\CompTIA\_port-kits\linuxplus\` (`lxp-bank.py`, `bank-report.json`).
   - 29 dropped: 3 drag-and-drop/simulation items with no key, 1 with image-only options, 6 whose exhibit is missing,
@@ -51,6 +51,12 @@ Rules for this folder:
   - 21 answer keys changed after review, where the community vote disagreed and the key was wrong
     (17, 26, 30, 40, 46, 60, 68, 69, 88, 109, 126, 128, 133, 137, 138, 141, 142, 143, 148, 163, 167).
   - Answer positions rebalanced per domain; Q62 and Q219 had small text repairs.
+  - **Second review (2026-12-11)**, report in `_port-kits/linuxplus/question-review-2026-12-10.md`, applied in
+    `lxp-bank.py` (OVERRIDE/POSTDROP/SPLITOPT/FIXOPT/FIXSTEM/NOTE) without moving any other question's answer position:
+    keys changed for 49 and 202; key options repaired for 39, 69, 103, 109, 161, 211, 223; 139's merged options split;
+    stems rewritten for 5, 16, 17, 19, 26, 122, 134, 141, 176, 224; OCR typos fixed in about 30 more; 107 dropped
+    (exhibit missing), so the set now has **227**. The 78 "source explanations" were only page images of the source
+    site (shown as raw `![Diagram ...]` text); they are removed. 21 reviewed questions now carry a written explanation.
 - **Template:** synced from CourseTemplate's working tree, which now records `template-v6` (2026-12-10: adds the practice
   quiz "Questions to include" choice: All, Not seen yet, Got wrong, Not seen + got wrong). v5 and v6 are still
   uncommitted in CourseTemplate, the same as Server+. With v6: 264 of 266 tests pass in the cloud (same open explanations check).
@@ -74,8 +80,8 @@ Rules for this folder:
 ## Open items
 
 - **Failing test:** `bank-quality` "every non-key option has its own explanation" fails for the provided set:
-  78 of 228 questions carry the source's explanation, none has per-option wrong-answer notes, and 150 have only the
-  answer line. Write explanations (correct + one per wrong option) to clear it, as for Cloud+ and Server+.
+  21 of 227 questions have a written explanation of the correct answer, none has per-option wrong-answer notes, and
+  206 have only the answer line (npm test on 2026-12-11: 293 of 294 pass, this is the one failure). Write explanations (correct + one per wrong option) to clear it, as for Cloud+ and Server+.
 - **XK0-005 set for an XK0-006 exam:** the provided questions predate XK0-006. Topics new in XK0-006 (Python, AI,
   SLA/SLO/SLI and monitoring, OpenTofu, Netplan, nftables) are covered only by the original chapter questions.
   Get an XK0-006 question set if you have one, and add it under `Library/XK0-006/`.
