@@ -34,8 +34,10 @@
     "uuid": "^13.0.0"
   },
   "optionalDependencies": {
-    "nodemon": "^3.1.14",
     "pg": "^8.20.0"
   },
-  "description": "CompTIA Linux+ (XK0-006) Study Buddy: study app on the shared CourseTemplate engine."
+  "description": "CompTIA Linux+ (XK0-006) Study Buddy: study app on the shared CourseTemplate engine.",
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
 }
